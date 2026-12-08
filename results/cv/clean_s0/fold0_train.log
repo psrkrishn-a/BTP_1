@@ -1,0 +1,114 @@
+/home/du3/23CS30037/btp1_23CS30037/BTP_1/venv/lib64/python3.9/site-packages/networkx/utils/backends.py:135: RuntimeWarning: networkx backend defined more than once: nx-loopback
+  backends.update(_get_backends("networkx.backends"))
+data/manifest_phrase.csv: 735 phrase rows (of 10979)
+[train] Indexing segments for 587 files...
+[train] 4206 segments from 587 files
+[val] Indexing segments for 75 files...
+[val] 539 segments from 75 files
+[test] Indexing segments for 73 files...
+[test] 502 segments from 73 files
+train 587 utts / val 75 / test 73
+train segments: class0=3515 class1=691 weight=[0.32857823371887207, 1.671421766281128]
+ep   1 | loss 1.8085 | val acc 0.890 bal 0.651 (healthy 0.97 path 0.33, 73 spk) | lr 1.00e-03 | 10s
+  -> saved best
+ep   2 | loss 1.1212 | val acc 0.164 bal 0.523 (healthy 0.05 path 1.00, 73 spk) | lr 1.00e-03 | 11s
+ep   3 | loss 0.9182 | val acc 0.836 bal 0.763 (healthy 0.86 path 0.67, 73 spk) | lr 1.00e-03 | 11s
+  -> saved best
+ep   4 | loss 0.7605 | val acc 0.603 bal 0.773 (healthy 0.55 path 1.00, 73 spk) | lr 1.00e-03 | 12s
+  -> saved best
+ep   5 | loss 0.7734 | val acc 0.836 bal 0.620 (healthy 0.91 path 0.33, 73 spk) | lr 1.00e-03 | 13s
+ep   6 | loss 0.7165 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.00e-03 | 13s
+ep   7 | loss 0.6150 | val acc 0.548 bal 0.742 (healthy 0.48 path 1.00, 73 spk) | lr 1.00e-03 | 14s
+ep   8 | loss 0.5378 | val acc 0.630 bal 0.789 (healthy 0.58 path 1.00, 73 spk) | lr 1.00e-03 | 14s
+  -> saved best
+ep   9 | loss 0.5379 | val acc 0.740 bal 0.804 (healthy 0.72 path 0.89, 73 spk) | lr 1.00e-03 | 15s
+  -> saved best
+ep  10 | loss 0.4937 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 1.00e-03 | 15s
+ep  11 | loss 0.4492 | val acc 0.808 bal 0.747 (healthy 0.83 path 0.67, 73 spk) | lr 1.00e-03 | 15s
+ep  12 | loss 0.4246 | val acc 0.822 bal 0.755 (healthy 0.84 path 0.67, 73 spk) | lr 1.00e-03 | 16s
+ep  13 | loss 0.4223 | val acc 0.877 bal 0.500 (healthy 1.00 path 0.00, 73 spk) | lr 1.00e-03 | 16s
+ep  14 | loss 0.3433 | val acc 0.808 bal 0.700 (healthy 0.84 path 0.56, 73 spk) | lr 1.00e-03 | 17s
+ep  15 | loss 0.3258 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 5.00e-04 | 17s
+ep  16 | loss 0.2550 | val acc 0.863 bal 0.492 (healthy 0.98 path 0.00, 73 spk) | lr 5.00e-04 | 17s
+ep  17 | loss 0.2492 | val acc 0.822 bal 0.660 (healthy 0.88 path 0.44, 73 spk) | lr 5.00e-04 | 18s
+ep  18 | loss 0.2256 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 5.00e-04 | 18s
+ep  19 | loss 0.2196 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 5.00e-04 | 19s
+ep  20 | loss 0.2252 | val acc 0.849 bal 0.580 (healthy 0.94 path 0.22, 73 spk) | lr 5.00e-04 | 19s
+ep  21 | loss 0.2096 | val acc 0.863 bal 0.492 (healthy 0.98 path 0.00, 73 spk) | lr 2.50e-04 | 20s
+ep  22 | loss 0.1626 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 2.50e-04 | 20s
+ep  23 | loss 0.1747 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 2.50e-04 | 20s
+ep  24 | loss 0.1680 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 2.50e-04 | 21s
+ep  25 | loss 0.1479 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 2.50e-04 | 21s
+ep  26 | loss 0.1407 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.50e-04 | 22s
+ep  27 | loss 0.1551 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.25e-04 | 22s
+ep  28 | loss 0.1348 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.25e-04 | 23s
+ep  29 | loss 0.1329 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 1.25e-04 | 23s
+ep  30 | loss 0.1416 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.25e-04 | 24s
+ep  31 | loss 0.1344 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 1.25e-04 | 24s
+ep  32 | loss 0.1271 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.25e-04 | 25s
+ep  33 | loss 0.1326 | val acc 0.863 bal 0.492 (healthy 0.98 path 0.00, 73 spk) | lr 6.25e-05 | 25s
+ep  34 | loss 0.1296 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 6.25e-05 | 26s
+ep  35 | loss 0.1262 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 6.25e-05 | 26s
+ep  36 | loss 0.1233 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 6.25e-05 | 27s
+ep  37 | loss 0.1185 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 6.25e-05 | 27s
+ep  38 | loss 0.1057 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 6.25e-05 | 27s
+ep  39 | loss 0.1170 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.13e-05 | 28s
+ep  40 | loss 0.1287 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.13e-05 | 28s
+ep  41 | loss 0.1275 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.13e-05 | 29s
+ep  42 | loss 0.1319 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 3.13e-05 | 29s
+ep  43 | loss 0.1184 | val acc 0.890 bal 0.603 (healthy 0.98 path 0.22, 73 spk) | lr 3.13e-05 | 29s
+ep  44 | loss 0.1214 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.13e-05 | 30s
+ep  45 | loss 0.1137 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.56e-05 | 30s
+ep  46 | loss 0.1079 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.56e-05 | 31s
+ep  47 | loss 0.1237 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.56e-05 | 31s
+ep  48 | loss 0.1280 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.56e-05 | 32s
+ep  49 | loss 0.1075 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.56e-05 | 32s
+ep  50 | loss 0.1152 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.56e-05 | 33s
+ep  51 | loss 0.1055 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 7.81e-06 | 33s
+ep  52 | loss 0.1215 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 7.81e-06 | 33s
+ep  53 | loss 0.1169 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 7.81e-06 | 34s
+ep  54 | loss 0.1301 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 7.81e-06 | 34s
+ep  55 | loss 0.1130 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 7.81e-06 | 35s
+ep  56 | loss 0.1075 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 7.81e-06 | 35s
+ep  57 | loss 0.1164 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.91e-06 | 35s
+ep  58 | loss 0.1335 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.91e-06 | 36s
+ep  59 | loss 0.1125 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.91e-06 | 36s
+ep  60 | loss 0.1050 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.91e-06 | 37s
+ep  61 | loss 0.1160 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.91e-06 | 37s
+ep  62 | loss 0.0984 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 3.91e-06 | 38s
+ep  63 | loss 0.1141 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.95e-06 | 38s
+ep  64 | loss 0.1175 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.95e-06 | 39s
+ep  65 | loss 0.1050 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.95e-06 | 39s
+ep  66 | loss 0.1097 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.95e-06 | 40s
+ep  67 | loss 0.1084 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.95e-06 | 40s
+ep  68 | loss 0.1110 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.95e-06 | 41s
+ep  69 | loss 0.1058 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 9.77e-07 | 41s
+ep  70 | loss 0.1116 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 9.77e-07 | 42s
+ep  71 | loss 0.1147 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 9.77e-07 | 42s
+ep  72 | loss 0.1199 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 9.77e-07 | 42s
+ep  73 | loss 0.1169 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 9.77e-07 | 43s
+ep  74 | loss 0.1228 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 9.77e-07 | 43s
+ep  75 | loss 0.1110 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 4.88e-07 | 44s
+ep  76 | loss 0.1146 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 4.88e-07 | 44s
+ep  77 | loss 0.1253 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 4.88e-07 | 44s
+ep  78 | loss 0.1065 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 4.88e-07 | 45s
+ep  79 | loss 0.1246 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 4.88e-07 | 45s
+ep  80 | loss 0.1137 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 4.88e-07 | 46s
+ep  81 | loss 0.1240 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.44e-07 | 46s
+ep  82 | loss 0.1217 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.44e-07 | 46s
+ep  83 | loss 0.1184 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.44e-07 | 47s
+ep  84 | loss 0.1158 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.44e-07 | 47s
+ep  85 | loss 0.1191 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.44e-07 | 48s
+ep  86 | loss 0.1153 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 2.44e-07 | 48s
+ep  87 | loss 0.1116 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.22e-07 | 49s
+ep  88 | loss 0.1179 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.22e-07 | 49s
+ep  89 | loss 0.1189 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.22e-07 | 50s
+ep  90 | loss 0.1166 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.22e-07 | 50s
+ep  91 | loss 0.1308 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.22e-07 | 51s
+ep  92 | loss 0.1107 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 1.22e-07 | 51s
+ep  93 | loss 0.1176 | val acc 0.877 bal 0.548 (healthy 0.98 path 0.11, 73 spk) | lr 6.10e-08 | 52s
+lr below threshold, stopping
+
+BEST epoch 9 (val bal 0.804)
+CLEAN TEST (phrase): acc 0.767 bal 0.655 | healthy recall 0.81 path recall 0.50 | 73 speakers
+saved: checkpoints/cv/clean_s0_fold0.pt

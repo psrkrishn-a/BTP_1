@@ -1,0 +1,47 @@
+# ============================================================
+# Config — fill in paths once you've extracted the data locally
+# ============================================================
+
+paths:
+  healthy_dir: "data/raw/healthy"          # after extracting healthy.zip
+  dysphonia_dir: "data/raw/dysphonie"      # after extracting Dysphonie.zip
+  noise_dir: "data/QUT-NOISE"                  # street/home/car folders from QUT-NOISE
+  output_dir: "results"
+  checkpoint_dir: "checkpoints"
+
+audio:
+  target_sr: 16000        # paper downsamples to 16kHz
+  segment_ms: 500         # CNN input segment length
+  hop_ms: 250              # 50% overlap
+  stft_window_ms: 10
+  stft_hop_ms: 10          # "no overlap" per paper -> hop == window
+
+split:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  seed: 42
+
+train:
+  cnn:
+    optimizer: sgd
+    lr: 0.001
+    weight_decay: 0.0005
+    batch_size: 32
+    max_epochs: 100
+    scheduler_patience: 5
+    scheduler_factor: 0.5
+    min_lr_ratio: 0.0001   # stop when lr < min_lr_ratio * initial lr
+
+adapt:
+  cnn:
+    optimizer: sgd
+    lr: 0.0001
+    weight_decay: 0.0005
+    epochs: 1
+
+noise:
+  snr_train_db: [5, 10, 15, 20]
+  snr_test_db: [5, 7.5, 10, 12.5, 15, 17.5, 20, 22.5]
+
+seeds: [0, 1, 2, 3, 4]

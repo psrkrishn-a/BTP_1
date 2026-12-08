@@ -1,0 +1,17 @@
+nohup: ignoring input
+=== fold 0 (clean, seed 0, gpu 0) ===
+  $ /home/du3/23CS30037/btp1_23CS30037/BTP_1/venv/bin/python /home/du3/23CS30037/btp1_23CS30037/BTP_1/scripts/train_cnn_v2.py --group phrase --splits data/cv/fold0_splits.csv --out checkpoints/cv/clean_s0_fold0.pt --seed 0 --epochs 100
+  !! failed (see results/cv/clean_s0/fold0_train.log)
+=== fold 1 (clean, seed 0, gpu 0) ===
+  $ /home/du3/23CS30037/btp1_23CS30037/BTP_1/venv/bin/python /home/du3/23CS30037/btp1_23CS30037/BTP_1/scripts/train_cnn_v2.py --group phrase --splits data/cv/fold1_splits.csv --out checkpoints/cv/clean_s0_fold1.pt --seed 0 --epochs 100
+  !! failed (see results/cv/clean_s0/fold1_train.log)
+=== fold 2 (clean, seed 0, gpu 0) ===
+  $ /home/du3/23CS30037/btp1_23CS30037/BTP_1/venv/bin/python /home/du3/23CS30037/btp1_23CS30037/BTP_1/scripts/train_cnn_v2.py --group phrase --splits data/cv/fold2_splits.csv --out checkpoints/cv/clean_s0_fold2.pt --seed 0 --epochs 100
+  !! failed (see results/cv/clean_s0/fold2_train.log)
+=== fold 3 (clean, seed 0, gpu 0) ===
+  $ /home/du3/23CS30037/btp1_23CS30037/BTP_1/venv/bin/python /home/du3/23CS30037/btp1_23CS30037/BTP_1/scripts/train_cnn_v2.py --group phrase --splits data/cv/fold3_splits.csv --out checkpoints/cv/clean_s0_fold3.pt --seed 0 --epochs 100
+  !! failed (see results/cv/clean_s0/fold3_train.log)
+=== fold 4 (clean, seed 0, gpu 0) ===
+  $ /home/du3/23CS30037/btp1_23CS30037/BTP_1/venv/bin/python /home/du3/23CS30037/btp1_23CS30037/BTP_1/scripts/train_cnn_v2.py --group phrase --splits data/cv/fold4_splits.csv --out checkpoints/cv/clean_s0_fold4.pt --seed 0 --epochs 100
+  !! failed (see results/cv/clean_s0/fold4_train.log)
+done
