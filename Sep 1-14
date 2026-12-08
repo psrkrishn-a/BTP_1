@@ -1,0 +1,135 @@
+QUT-NOISE download summary
+
+You wanted only these three datasets from the QUT-NOISE repository:
+
+CAR
+HOME
+STREET
+
+Repository: QUT-NOISE GitHub repository
+
+1. We chose aria2c
+
+Instead of downloading through the browser/GitHub website, we used aria2c because it supports:
+
+Multiple connections
+Resume after interruption
+Automatic retries
+Better download speeds
+
+Installed with:
+
+sudo apt update
+sudo apt install aria2
+2. We initially downloaded CAR to the wrong location
+
+The first command used:
+
+/home/psrk-linux/datasets/QUT-NOISE/
+
+So CAR ended up here:
+
+/home/psrk-linux/datasets/QUT-NOISE/qutnoisecar.zip
+
+Your intended location was:
+
+~/Desktop/Sem_7/BTP_1/data/QUT-NOISE
+
+We corrected this by moving CAR:
+
+mkdir -p ~/Desktop/Sem_7/BTP_1/data/QUT-NOISE
+
+mv /home/psrk-linux/datasets/QUT-NOISE/qutnoisecar.zip \
+~/Desktop/Sem_7/BTP_1/data/QUT-NOISE/
+3. We discovered the QUT server is the bottleneck
+
+Your internet speed is about 91 Mbps, but the QUT server initially gave much lower speeds.
+
+We tested it with curl and got:
+
+Speed: 174077 bytes/sec
+
+That's only about 170 KiB/s / 1.4 Mbps.
+
+So the issue isn't your internet connection.
+
+4. We tried 16 connections
+
+Initially, aria2c with 16 connections gave approximately:
+
+4–5 MiB/s
+
+which was much better.
+
+Some connections produced:
+
+TLS connection was non-properly terminated
+
+But aria2c was able to retry and resume.
+
+We therefore kept using 16 connections with retry/resume settings:
+
+-x 16
+-s 16
+-c
+--max-tries=0
+--retry-wait=5
+5. CAR successfully finished
+
+Eventually:
+
+Download complete:
+qutnoisecar.zip
+
+avg speed: 3.2 MiB/s
+Status: OK
+
+So CAR is completely downloaded.
+
+It should now be located at:
+
+~/Desktop/Sem_7/BTP_1/data/QUT-NOISE/qutnoisecar.zip
+6. Remaining downloads
+
+You still need to download:
+
+qutnoisehome.zip
+qutnoisestreet.zip
+
+And they should be downloaded directly into:
+
+~/Desktop/Sem_7/BTP_1/data/QUT-NOISE/
+
+using the same 16-connection/retry approach.
+
+7. After downloading
+
+Your final directory should look like:
+
+~/Desktop/Sem_7/BTP_1/data/QUT-NOISE/
+│
+├── qutnoisecar.zip
+├── qutnoisehome.zip
+└── qutnoisestreet.zip
+
+Then we will:
+
+Verify → Extract → Check → Delete ZIPs
+
+For example:
+
+cd ~/Desktop/Sem_7/BTP_1/data/QUT-NOISE
+
+unzip -t qutnoisecar.zip
+unzip -t qutnoisehome.zip
+unzip -t qutnoisestreet.zip
+
+Then extract:
+
+unzip qutnoisecar.zip
+unzip qutnoisehome.zip
+unzip qutnoisestreet.zip
+
+And only after confirming the extraction is successful, delete the ZIP files:
+
+rm qutnoisecar.zip qutnoisehome.zip qutnoisestreet.zip

@@ -1,6 +1,14 @@
-data/
+data/*
+!data/cv/
+!data/cv/**
+!data/manifest.csv
+!data/manifest_phrase.csv
+!data/sbvoice/
+!data/sbvoice/**
+!data/splits.csv
 venv/
 .venv/
 __pycache__/
 *.pyc
 .DS_Store
+Sep 1-14.txt
