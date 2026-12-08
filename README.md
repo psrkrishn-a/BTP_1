@@ -1,8 +1,7 @@
 # BTP_1
 
-#### Excluded Large Directories
+## Excluded Large Directories
 - `data/` (~13 GB): Excluded from GitHub and local code clones due to size. Obtain or place datasets separately in `data/` before running scripts.
-## Data Directory (`data/` — Excluded, ~13 GB)
 The `data/` directory is excluded from GitHub due to size. Place the dataset files under `data/` using this layout:
 
 - `data/manifest.csv` — Dataset manifest mapping audio/sample entries and metadata
